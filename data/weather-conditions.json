@@ -1,0 +1,72 @@
+[
+ [
+  0,
+  0,
+  "Clear sky",
+  "sun",
+  "Good driving conditions."
+ ],
+ [
+  1,
+  2,
+  "Partly cloudy",
+  "cloud-sun",
+  "Good driving conditions."
+ ],
+ [
+  3,
+  3,
+  "Overcast",
+  "cloud",
+  "Good driving conditions."
+ ],
+ [
+  45,
+  48,
+  "Fog",
+  "fog",
+  "Low visibility: use dipped headlights and keep your distance."
+ ],
+ [
+  51,
+  57,
+  "Drizzle",
+  "rain",
+  "Damp roads: allow a little more braking distance."
+ ],
+ [
+  61,
+  67,
+  "Rain",
+  "rain",
+  "Wet roads: slow down and watch for spray."
+ ],
+ [
+  71,
+  77,
+  "Snow",
+  "snow",
+  "Snow on the roads: expect slower traffic and longer trips."
+ ],
+ [
+  80,
+  82,
+  "Rain showers",
+  "rain",
+  "Sudden showers: roads may turn slippery quickly."
+ ],
+ [
+  85,
+  86,
+  "Snow showers",
+  "snow",
+  "Snow showers: roads may be icy in places."
+ ],
+ [
+  95,
+  99,
+  "Thunderstorm",
+  "storm",
+  "Storms: avoid driving if you can."
+ ]
+]

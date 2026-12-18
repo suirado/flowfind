@@ -1,0 +1,104 @@
+{
+ "filler": "restaurant restaurante restaurantul pizzeria pizza cafe caffe cafea coffee cafeneaua cofetaria bar pub bistro the a la le il el lounge club grill house casa cu de din si and of von und der die das et du des di del al shop fast food kitchen by garden gradina parc parcul park biserica church catedrala cathedral muzeul museum muzeu palatul palace castelul castle statuia statue monumentul monument turnul tower strada street piata square podul bridge fantana bustul memorial",
+ "street": "^(str|strada|aleea|aleile|bulevardul|bd|b-?dul|calea|soseaua|sos|intrarea|fundatura|drumul|splaiul|ulica|avenue of)\\b|\\b(street|street no|stra(ss|ß)e|utca|ulica)( \\d+\\w?)?$",
+ "not_food": "\\bs\\.? ?c\\.? |\\bs\\.? ?r\\.? ?l\\b|nails|\\w+tech\\b|\\b(impex|pfa|insurance|bet|consult\\w*|proiect|catering|evenimente?|events?|nunt[aăi]\\w*|botez\\w*|wedding|mariage|organiz\\w*|sala de|foto\\w*|video\\w*|studio|media|imobiliar\\w*|apartments?|videochat|casino|pariuri|limuzin\\w*|masina|taxi|wolt|glovo|tazz|bolt market|livrare|delivery|mobil|benzinarie|market|supermarket|magazin|farmacie|salon|academy|school|scoala|gradinita|tabara|tabere)\\b|\\.(ro|com|eu|net)$",
+ "not_sight": "\\bs\\.? ?r\\.? ?l\\b|\\b(untitled|fara titlu|impex|festival\\w*|zilele|noptile|days|targ(ul)?|tours?|tour guide|guided|events?|evenimente|videochat|tabere|camp|camps|asociatia|ansamblul|corul|korus|trupa|band|dj|studio|film|records|rehearsal|party|club|rent|photo\\w*|foto\\w*|media|agency|agentia|escape room|paintball|laser ?tag|derby|pop up|directia|judetean[aă]?|judetul|nunta|wedding|shop|magazin|casa de cultura mobila|mobile?|zapada|snowman|betivi|bancut\\w*|bancuta|scara|bloc(ul)?|acasa|home|my house|la mine|la noi|la tata|la mama|la bunic\\w*)\\b|\\.(ro|com|eu|net)$",
+ "kinds": {
+  "food": "restaurant|eatery|food_(?!and_bev)|cafe|coffee|(^|_)bar($|_)|pub|brew|wine|bakery|dessert|ice_cream|juice|lounge|hotel|bed_and|inn|deli|pizz|tea_|smoothie|candy|patiss|diner|steak|buffet|canteen|music_venue",
+  "cafe": "restaurant|eatery|food_(?!and_bev)|cafe|coffee|(^|_)bar($|_)|bakery|dessert|ice_cream|juice|lounge|hotel|tea_|smoothie|candy|patiss|donut|chocolat|bookstore",
+  "drinks": "restaurant|eatery|cafe|coffee|(^|_)bar($|_)|pub|brew|wine|lounge|club|music_venue|arcade|hotel|karaoke|night",
+  "sights": "historic|monument|museum|worship|church|cathedral|monaster|synagogue|mosque|temple|castle|fort|tower|landmark|attraction|cultural|theat|palace|memorial|statue|sculpture|observator|planetarium|zoo|aquarium|garden|lookout|bridge|fountain|cave|ruin|archaeo|opera|plaza|scenic|lake|waterfall|beach|cemetery|stadium",
+  "museums": "museum|galler|historic|cultural|exhibit|planetarium|science",
+  "parks": "park($|_)|garden|zoo|forest|nature|aquarium|recreation"
+ },
+ "not_their_site": "facebook fb whatsapp g instagram tiktok youtube google tripadvisor booking dynadot nameshift fbcdn ytimg wikipedia wikimedia linktr listafirme paginiaurii paginialbe dishfinder smart-menu menulist welcometoromania tripscanner restaurantguru foursquare yelp wolt glovoapp glovo tazz foodpanda bolt ubereats deliveroo business getlokal infofirme firme cluj timisoara-info vatra-mcp clujtourism visitcluj airbnb hexagon twitter x pinterest linkedin wixsite godaddy sedo afternic dan",
+ "from_overture": {
+  "restaurant": [
+   "food",
+   "Restaurant"
+  ],
+  "casual_eatery": [
+   "food",
+   "Casual food"
+  ],
+  "fast_food_restaurant": [
+   "food",
+   "Fast food"
+  ],
+  "food_court": [
+   "food",
+   "Food court"
+  ],
+  "food_truck_stand": [
+   "food",
+   "Food truck"
+  ],
+  "cafe": [
+   "cafe",
+   "Café"
+  ],
+  "coffee_shop": [
+   "cafe",
+   "Coffee shop"
+  ],
+  "non_alcoholic_beverage_venue": [
+   "cafe",
+   "Café"
+  ],
+  "smoothie_juice_bar": [
+   "cafe",
+   "Juice bar"
+  ],
+  "bar": [
+   "drinks",
+   "Bar"
+  ],
+  "lounge": [
+   "drinks",
+   "Lounge"
+  ],
+  "brewery": [
+   "drinks",
+   "Brewery"
+  ],
+  "winery": [
+   "drinks",
+   "Winery"
+  ],
+  "dance_club": [
+   "drinks",
+   "Nightclub"
+  ],
+  "distillery": [
+   "drinks",
+   "Distillery"
+  ],
+  "park": [
+   "parks",
+   "Park"
+  ],
+  "garden": [
+   "parks",
+   "Garden"
+  ],
+  "national_park": [
+   "parks",
+   "National park"
+  ]
+ },
+ "wiki_not": "station|metro\\b|railway|commune|suburb|district|neighbou?rhood|quarter|arrondissement|street|avenue|boulevard|road|compan|school|universit|college|institut|hospital|event|battle|attack|fire\\b|former|demolished|destroyed|defunct|proposed|planned|airport|embassy|political|newspaper|prison|headquarters|painting|collection|department|lost\\b|village|town\\b|city\\b(?! (?:hall|gate|wall|park))|organi[sz]ation|restaurant|nightclub|hotel (?:in|chain)|housing|office|insurrection|revolt|uprising|massacre|siege|riots?\\b|coup\\b|treaty",
+ "wiki_kinds": [
+  [
+   "museums",
+   "museum|art gallery"
+  ],
+  [
+   "parks",
+   "public park|urban park|botanical garden|park|garden|arboretum"
+  ],
+  [
+   "sights",
+   "cathedral|basilica|church|chapel|abbey|monastery|synagogue|mosque|temple|pagoda|palace|castle|château|chateau|citadel|fortress|fort|mansion|triumphal arch|arch|lattice tower|tower|monument|memorial|mausoleum|cemetery|statue|sculpture|fountain|opera house|theatre|theater|concert hall|bridge|square|plaza|lighthouse|city gate|city hall|town hall|ruins|archaeological site|historic\\w* \\w+|landmark|zoo|aquarium|amusement park|theme park|skyscraper|stadium|library|lake|beach|waterfall"
+  ]
+ ]
+}

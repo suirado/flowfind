@@ -1,0 +1,9 @@
+.env
+.env.*
+.venv
+.claude
+__pycache__
+cache
+*.log
+video
+docs

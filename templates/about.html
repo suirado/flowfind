@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body_class %}page-about{% endblock %}
+{% block content %}
+<main class="about glass">
+  <h1 class="panel-title">Where the data comes from</h1>
+  {% if live %}
+  <p>Road speeds, incidents and the coloured roads on the map come live from the
+     TomTom Traffic API and refresh every few minutes.</p>
+  {% else %}
+  <p>No TomTom key is set, so traffic is simulated from the time of day.
+     Put your key in a <code>.env</code> file (see <code>.env.example</code>) to see live traffic.</p>
+  {% endif %}
+  <p>The map itself is drawn from OpenStreetMap data, served by OpenFreeMap.</p>
+  <p>Developers can read the same traffic data as JSON at <a href="/api/traffic">/api/traffic</a>.</p>
+  <p><a href="{{ url_for('home') }}">Back to the map</a></p>
+</main>
+{% endblock %}

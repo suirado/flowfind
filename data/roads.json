@@ -1,0 +1,10 @@
+[
+  {"name": "Main Street", "limit_kmh": 50, "points": [[0.0, -0.03], [0.0, 0.03]]},
+  {"name": "Central Avenue", "limit_kmh": 50, "points": [[-0.025, 0.0], [0.025, 0.0]]},
+  {"name": "River Road", "limit_kmh": 60, "points": [[0.012, -0.03], [0.015, 0.0], [0.01, 0.03]]},
+  {"name": "Station Boulevard", "limit_kmh": 50, "points": [[-0.012, -0.025], [-0.01, 0.025]]},
+  {"name": "Ring Road North", "limit_kmh": 70, "points": [[0.025, -0.035], [0.03, 0.0], [0.025, 0.035]]},
+  {"name": "Ring Road South", "limit_kmh": 70, "points": [[-0.025, -0.035], [-0.03, 0.0], [-0.025, 0.035]]},
+  {"name": "University Street", "limit_kmh": 30, "points": [[-0.02, 0.015], [0.02, 0.015]]},
+  {"name": "Market Lane", "limit_kmh": 30, "points": [[-0.015, -0.015], [0.015, -0.015]]}
+]

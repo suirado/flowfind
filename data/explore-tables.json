@@ -1,0 +1,223 @@
+{
+ "NOMINATIM_TERMS": [
+  "restaurant",
+  "fast food",
+  "cafe",
+  "ice cream",
+  "bakery",
+  "bar",
+  "pub",
+  "biergarten",
+  "museum",
+  "gallery",
+  "attraction",
+  "artwork",
+  "monument",
+  "memorial",
+  "castle",
+  "ruins",
+  "archaeological site",
+  "viewpoint",
+  "place of worship",
+  "park",
+  "zoo"
+ ],
+ "KINDS": {
+  "amenity=restaurant": [
+   "food",
+   "Restaurant"
+  ],
+  "amenity=fast_food": [
+   "food",
+   "Fast food"
+  ],
+  "amenity=cafe": [
+   "cafe",
+   "Café"
+  ],
+  "amenity=ice_cream": [
+   "cafe",
+   "Ice cream"
+  ],
+  "shop=bakery": [
+   "cafe",
+   "Bakery"
+  ],
+  "amenity=bar": [
+   "drinks",
+   "Bar"
+  ],
+  "amenity=pub": [
+   "drinks",
+   "Pub"
+  ],
+  "amenity=biergarten": [
+   "drinks",
+   "Beer garden"
+  ],
+  "tourism=attraction": [
+   "sights",
+   "Attraction"
+  ],
+  "tourism=viewpoint": [
+   "sights",
+   "Viewpoint"
+  ],
+  "tourism=artwork": [
+   "sights",
+   "Artwork"
+  ],
+  "historic=monument": [
+   "sights",
+   "Monument"
+  ],
+  "historic=memorial": [
+   "sights",
+   "Memorial"
+  ],
+  "historic=castle": [
+   "sights",
+   "Castle"
+  ],
+  "historic=ruins": [
+   "sights",
+   "Ruins"
+  ],
+  "historic=church": [
+   "sights",
+   "Historic church"
+  ],
+  "historic=archaeological_site": [
+   "sights",
+   "Archaeological site"
+  ],
+  "tourism=museum": [
+   "museums",
+   "Museum"
+  ],
+  "tourism=gallery": [
+   "museums",
+   "Gallery"
+  ],
+  "leisure=park": [
+   "parks",
+   "Park"
+  ],
+  "leisure=garden": [
+   "parks",
+   "Garden"
+  ],
+  "tourism=zoo": [
+   "parks",
+   "Zoo"
+  ],
+  "amenity=place_of_worship": [
+   "sights",
+   "Church"
+  ],
+  "tourism=theme_park": [
+   "parks",
+   "Theme park"
+  ]
+ },
+ "WORDS": {
+  "food": [
+   "eat",
+   "food",
+   "dinner",
+   "lunch",
+   "restaurant",
+   "hungry",
+   "meal"
+  ],
+  "cafe": [
+   "coffee",
+   "cafe",
+   "café",
+   "breakfast",
+   "cake",
+   "dessert",
+   "brunch",
+   "ice cream",
+   "bakery",
+   "work"
+  ],
+  "drinks": [
+   "drink",
+   "beer",
+   "bar",
+   "pub",
+   "cocktail",
+   "wine",
+   "night"
+  ],
+  "sights": [
+   "see",
+   "sight",
+   "visit",
+   "tourist",
+   "monument",
+   "history",
+   "view",
+   "photo",
+   "landmark"
+  ],
+  "museums": [
+   "museum",
+   "art",
+   "gallery",
+   "exhibition",
+   "culture",
+   "rain"
+  ],
+  "parks": [
+   "park",
+   "walk",
+   "nature",
+   "garden",
+   "kids",
+   "outdoor",
+   "picnic",
+   "green"
+  ]
+ },
+ "ASK_SCHEMA": {
+  "type": "OBJECT",
+  "properties": {
+   "summary": {
+    "type": "STRING"
+   },
+   "picks": {
+    "type": "ARRAY",
+    "items": {
+     "type": "OBJECT",
+     "properties": {
+      "id": {
+       "type": "STRING"
+      },
+      "reason": {
+       "type": "STRING"
+      }
+     },
+     "required": [
+      "id",
+      "reason"
+     ]
+    }
+   }
+  },
+  "required": [
+   "summary",
+   "picks"
+  ]
+ },
+ "ASK_RULES": "You help someone choose places to go near them. Pick only from the list you are given, by its number. First match the kind of place to the request: coffee or working means cafés, eating means restaurants, drinks means bars, seeing or visiting means sights, museums and parks. Then prefer places that are open now and close by, and think about the time of day and the weather. Give up to 6 picks, best first. Each reason is under 15 words and uses only the facts in the list (kind, distance, open now, features): never claim ratings, quality or anything else you were not told. The summary is one friendly sentence.",
+ "CAT_NAMES": {
+  "food": "restaurant",
+  "cafe": "café",
+  "drinks": "bar",
+  "sights": "sight",
+  "museums": "museum",
+  "parks": "park"
+ }
+}
